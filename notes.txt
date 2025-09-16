@@ -6,3 +6,4 @@ git log
 git log --oneline
 .gitignore
 .gitkeep
+"q" is used to exit from the git output from the terminal
