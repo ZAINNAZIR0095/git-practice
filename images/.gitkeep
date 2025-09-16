@@ -1,0 +1,4 @@
+The .gitkeep file is a conventional, though not officially recognized by Git, method used to ensure that empty directories are included in a Git repository.It serves as a placeholder file.It is typically an empty file, but can also contain a message describing the directory's purpose.  
+
+
+it means that the empty folger is also pushed to the git if we createed the empty folder without the .gitkeep it will not be pushed to the git so thats why we need the .gitkeep
