@@ -1,0 +1,8 @@
+git status
+git init
+git add 
+git commit -m "your message" //on every commit we will get a unique id which is dependent on the previus one which is will be used to find that what we will commit 
+git log
+git log --oneline
+.gitignore
+.gitkeep
