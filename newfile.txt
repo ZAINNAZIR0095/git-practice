@@ -4,3 +4,4 @@ changes again in the new branch
 more changes in the new branch
 new changes for fith time
 changes using the new branch 6 time
+changes using the new branch 7 time
