@@ -16,3 +16,4 @@ git checkout orange-mode // This command switches to the orange-mode branch. if 
 //whenever you switches to a new branch the data off previous branch is hided and the swithed branch data is showd up (means files of current branch is showed up)
 git merge your-branch-name //merges you r branch means you need to be at main parent branch and then run this command with the  name of the branch to be merged 
 //merges both branches but the data will also remains in the sub branch which is will be merged 
+"git merge --abort" to abort the merge
