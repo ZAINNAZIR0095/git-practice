@@ -7,3 +7,13 @@ git log --oneline
 .gitignore
 .gitkeep
 "q" is used to exit from the git output from the terminal
+head in git  // HEAD is a symbolic reference that points to the currently active branch  , and also the current working stage of you directory
+git branch //it will check the selected branch and also list all the existed branches
+git branch YOUR_BRANCH_NAME  //for new branch
+git switch BRANCH_YOU_WANT_TO_SHIFT  //used to go from one to other branch
+git switch -c dark-mode  //created new branch and also switxh us to that branch (if branch exist it will only redirect you to that ohterwise it will create it and then redirect)
+git checkout orange-mode // This command switches to the orange-mode branch. if not exist it will give error
+//whenever you switches to a new branch the data off previous branch is hided and the swithed branch data is showd up (means files of current branch is showed up)
+git merge your-branch-name //merges you r branch means you need to be at main parent branch and then run this command with the  name of the branch to be merged 
+//merges both branches but the data will also remains in the sub branch which is will be merged 
+"git merge --abort" to abort the merge
